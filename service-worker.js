@@ -1,6 +1,6 @@
 // service-worker.js - FIXED (missing commas in STATIC_FILES)
 
-const CACHE_NAME = 'accounts-diary-v3-2-0';   // change this every time you upload new files
+const CACHE_NAME = 'accounts-diary-v3-2-1';   // change this every time you upload new files
 
 // Files to cache
 const STATIC_FILES = [
